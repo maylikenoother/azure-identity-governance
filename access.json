@@ -1,0 +1,51 @@
+{
+  "managedGroups": [
+    "cv-read",
+    "cv-logs"
+  ],
+  "teams": {
+    "support": [
+      "cv-read"
+    ],
+    "ops": [
+      "cv-read",
+      "cv-logs"
+    ]
+  },
+  "people": [
+    {
+      "id": "joiner",
+      "enabled": true,
+      "team": "support",
+      "groups": []
+    },
+    {
+      "id": "mover",
+      "enabled": true,
+      "team": "support",
+      "groups": [
+        "cv-read",
+        "cv-logs"
+      ]
+    },
+    {
+      "id": "leaver",
+      "enabled": false,
+      "team": "ops",
+      "groups": [
+        "cv-logs",
+        "cv-read",
+        "external"
+      ]
+    },
+    {
+      "id": "stable",
+      "enabled": true,
+      "team": "ops",
+      "groups": [
+        "cv-read",
+        "cv-logs"
+      ]
+    }
+  ]
+}
